@@ -7,4 +7,5 @@
 ㅤㅤㅤ
 ㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤyou  ㅤㅤ    are   ㅤㅤ  super    ㅤㅤ super   ㅤㅤ  cute   !
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/24204de9-af19-41a7-89fe-f5e6a7042ce2" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/1f4d8266-2522-43fd-b4b4-9a8689324758" />
+
