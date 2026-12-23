@@ -9,10 +9,10 @@
       
  ݁ ㅤㅤㅤㅤㅤㅤㅤ     ㅤ  ㅤ   ㅤ ㅤㅤ   ㅤㅤ<img width="400" height="49" alt="image" src="https://github.com/user-attachments/assets/acd6f5ca-4e0c-4e2b-9c38-1e1eea37aee0" />
 
-  ㅤ         ㅤ  ㅤㅤㅤ       ㅤㅤ⠀ㅤ  ㅤㅤ ㅤㅤㅤㅤ     <img width="400" height="28" alt="image" src="https://github.com/user-attachments/assets/58e375be-57c7-43f8-a93b-0652c5693f66" />
+  ㅤ         ㅤ  ㅤㅤㅤ       ㅤㅤ⠀ㅤ  ㅤㅤ ㅤㅤㅤㅤ    
 ㅤㅤ  ㅤㅤ  ㅤㅤㅤㅤ ㅤ  ㅤ ㅤㅤ ㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ     
-
-
+ ݁ ㅤㅤㅤㅤㅤㅤㅤ     ㅤ  ㅤ   ㅤ ㅤㅤ   ㅤㅤ
+ ݁ ㅤㅤㅤㅤㅤㅤㅤ     ㅤ  ㅤ   ㅤ ㅤㅤ   ㅤㅤ
 ㅤㅤㅤ
 ㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤyou  ㅤㅤ    are   ㅤㅤ  super    ㅤㅤ super   ㅤㅤ  cute   !
