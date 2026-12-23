@@ -17,7 +17,7 @@
 ㅤㅤ
         
  ݁ㅤㅤㅤㅤㅤㅤㅤ           ㅤㅤㅤㅤㅤㅤㅤ   dont     speak   .   .  
- ㅤㅤㅤㅤㅤㅤㅤ     ㅤ  ㅤ   ㅤ ㅤㅤ                                                       i   know  just  what   your   sayin    !ㅤㅤ 
+ ㅤㅤㅤㅤㅤㅤㅤ     ㅤ  ㅤ   ㅤ ㅤㅤ                   ㅤ     ㅤ   ㅤ                            i   know  just  what   your   sayin    !ㅤㅤ 
 
   ㅤㅤㅤㅤㅤㅤㅤ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ㅤㅤㅤㅤㅤㅤㅤ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ㅤㅤㅤㅤㅤㅤㅤ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ca7c71f2-cf5a-474d-8495-82b362fe6137" />
